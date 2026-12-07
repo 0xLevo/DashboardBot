@@ -36,718 +36,712 @@
                 <div class="flex flex-wrap gap-3 items-center">
                     <input type="text" id="search-input" placeholder="Search..." onkeyup="filterCoins()" class="bg-slate-900 border border-slate-700 px-4 py-2 rounded-lg text-sm outline-none w-48 focus:border-blue-500">
                     <button onclick="toggleFavoritesFilter()" id="fav-filter-btn" class="bg-blue-600 hover:bg-blue-500 px-4 py-2 rounded-lg text-sm font-bold transition">Show Favorites</button>
-                    <div class="text-[10px] text-slate-500 font-mono bg-slate-950 px-3 py-2 rounded-full border border-slate-800 uppercase">SYNCED: 2026-12-07 07:46:18</div>
+                    <div class="text-[10px] text-slate-500 font-mono bg-slate-950 px-3 py-2 rounded-full border border-slate-800 uppercase">SYNCED: 2026-12-07 21:14:31</div>
                 </div>
             </header>
 
             <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-10 lg:grid-cols-12 gap-2" id="coin-grid">
     
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQlRDIiwgInByaWNlIjogIjQ3ODY5Ljg5IiwgImNoYW5nZSI6ICIrMy4xMCUiLCAicnNpIjogIjI0LjEiLCAibWFjZCI6ICItNTk2MC43NTEyIiwgInZ3YXAiOiAiODA1NDMuOTQiLCAiZGlmZiI6ICItNDAuNTciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="BTC">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQlRDIiwgInByaWNlIjogIjQ3NTU0LjA5IiwgImNoYW5nZSI6ICIrMi40MiUiLCAicnNpIjogIjIzLjIiLCAibWFjZCI6ICItNTk4NS45NDMyIiwgInZ3YXAiOiAiODA1MDguNTEiLCAiZGlmZiI6ICItNDAuOTMiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="BTC">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BTC')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">BTC</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.10%</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.42%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRVRIIiwgInByaWNlIjogIjE0ODYuOTgiLCAiY2hhbmdlIjogIiszLjg0JSIsICJyc2kiOiAiMzEuNCIsICJtYWNkIjogIi0xNDUuNzcwNCIsICJ2d2FwIjogIjI2NDAuNjgiLCAiZGlmZiI6ICItNDMuNjkiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="ETH">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRVRIIiwgInByaWNlIjogIjE0NDkuNzAiLCAiY2hhbmdlIjogIisxLjI0JSIsICJyc2kiOiAiMjYuOCIsICJtYWNkIjogIi0xNDguNzQ0MyIsICJ2d2FwIjogIjI2MzkuMjciLCAiZGlmZiI6ICItNDUuMDciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="ETH">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ETH')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ETH</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.84%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.24%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQk5CIiwgInByaWNlIjogIjQ2Mi4xNiIsICJjaGFuZ2UiOiAiKzAuODAlIiwgInJzaSI6ICIyNy4zIiwgIm1hY2QiOiAiLTQ2Ljk3MzciLCAidndhcCI6ICI3NzIuOTIiLCAiZGlmZiI6ICItNDAuMjEiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="BNB">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQk5CIiwgInByaWNlIjogIjQ1MC40MiIsICJjaGFuZ2UiOiAiLTEuNzYlIiwgInJzaSI6ICIyNS4xIiwgIm1hY2QiOiAiLTQ3LjkxMDIiLCAidndhcCI6ICI3NzIuNDciLCAiZGlmZiI6ICItNDEuNjkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="BNB">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BNB')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">BNB</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.80%</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.76%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU09MIiwgInByaWNlIjogIjYxLjY5IiwgImNoYW5nZSI6ICIrMC43MCUiLCAicnNpIjogIjMxLjgiLCAibWFjZCI6ICItNS43NzI1IiwgInZ3YXAiOiAiMTEzLjYxIiwgImRpZmYiOiAiLTQ1LjcwIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="SOL">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU09MIiwgInByaWNlIjogIjU5LjUyIiwgImNoYW5nZSI6ICItMi44NCUiLCAicnNpIjogIjI4LjkiLCAibWFjZCI6ICItNS45NDU2IiwgInZ3YXAiOiAiMTEzLjQ2IiwgImRpZmYiOiAiLTQ3LjU0IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="SOL">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SOL')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">SOL</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.70%</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.84%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWFJQIiwgInByaWNlIjogIjAuNzkwIiwgImNoYW5nZSI6ICIrMi43MCUiLCAicnNpIjogIjI2LjgiLCAibWFjZCI6ICItMC4wNzk5IiwgInZ3YXAiOiAiMS43NCIsICJkaWZmIjogIi01NC42MiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="XRP">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWFJQIiwgInByaWNlIjogIjAuNzkxIiwgImNoYW5nZSI6ICIrMi43NSUiLCAicnNpIjogIjI2LjkiLCAibWFjZCI6ICItMC4wNzk4IiwgInZ3YXAiOiAiMS43NCIsICJkaWZmIjogIi01NC41NCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="XRP">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'XRP')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">XRP</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.70%</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.75%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQURBIiwgInByaWNlIjogIjAuMTMwIiwgImNoYW5nZSI6ICIrMC45MyUiLCAicnNpIjogIjMxLjgiLCAibWFjZCI6ICItMC4wMTE1IiwgInZ3YXAiOiAiMC4zMzAiLCAiZGlmZiI6ICItNjAuNTkiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="ADA">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQURBIiwgInByaWNlIjogIjAuMTMwIiwgImNoYW5nZSI6ICIrMS4wMSUiLCAicnNpIjogIjMyLjAiLCAibWFjZCI6ICItMC4wMTE1IiwgInZ3YXAiOiAiMC4zMzAiLCAiZGlmZiI6ICItNjAuNTQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="ADA">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ADA')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ADA</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.93%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.01%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVZBWCIsICJwcmljZSI6ICI1Ljc3IiwgImNoYW5nZSI6ICIrMS43MyUiLCAicnNpIjogIjI4LjgiLCAibWFjZCI6ICItMC41NzM5IiwgInZ3YXAiOiAiMTQuMjQiLCAiZGlmZiI6ICItNTkuNDciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="AVAX">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVZBWCIsICJwcmljZSI6ICI1LjYzIiwgImNoYW5nZSI6ICItMC43MCUiLCAicnNpIjogIjI1LjMiLCAibWFjZCI6ICItMC41ODUwIiwgInZ3YXAiOiAiMTQuMjMiLCAiZGlmZiI6ICItNjAuNDEiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="AVAX">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'AVAX')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">AVAX</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.73%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.70%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRE9HRSIsICJwcmljZSI6ICIwLjA0OTkiLCAiY2hhbmdlIjogIisxLjkyJSIsICJyc2kiOiAiMzguMiIsICJtYWNkIjogIi0wLjAwNDQiLCAidndhcCI6ICIwLjEzMSIsICJkaWZmIjogIi02Mi4wNCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="DOGE">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRE9HRSIsICJwcmljZSI6ICIwLjA0OTEiLCAiY2hhbmdlIjogIiswLjEwJSIsICJyc2kiOiAiMzYuMSIsICJtYWNkIjogIi0wLjAwNDUiLCAidndhcCI6ICIwLjEzMSIsICJkaWZmIjogIi02Mi42OSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="DOGE">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DOGE')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">DOGE</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.92%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.10%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRE9UIiwgInByaWNlIjogIjAuNTIwIiwgImNoYW5nZSI6ICItMC40MiUiLCAicnNpIjogIjIzLjQiLCAibWFjZCI6ICItMC4wNzc5IiwgInZ3YXAiOiAiMS41NyIsICJkaWZmIjogIi02Ni45MCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="DOT">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRE9UIiwgInByaWNlIjogIjAuNTI2IiwgImNoYW5nZSI6ICIrMC42NyUiLCAicnNpIjogIjI0LjUiLCAibWFjZCI6ICItMC4wNzc0IiwgInZ3YXAiOiAiMS41NyIsICJkaWZmIjogIi02Ni41MSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="DOT">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DOT')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">DOT</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.42%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVFJYIiwgInByaWNlIjogIjAuMjY1IiwgImNoYW5nZSI6ICIrMC40OSUiLCAicnNpIjogIjE4LjUiLCAibWFjZCI6ICItMC4wMTMwIiwgInZ3YXAiOiAiMC4zMTEiLCAiZGlmZiI6ICItMTQuODgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="TRX">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TRX')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">TRX</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.49%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTElOSyIsICJwcmljZSI6ICI3LjYzIiwgImNoYW5nZSI6ICIrMS4wOSUiLCAicnNpIjogIjMwLjEiLCAibWFjZCI6ICItMC42NDY2IiwgInZ3YXAiOiAiMTIuODkiLCAiZGlmZiI6ICItNDAuNzgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="LINK">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LINK')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">LINK</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.09%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0hJQiIsICJwcmljZSI6ICIwLjAwMDAwMzMwIiwgImNoYW5nZSI6ICIrMi4xNiUiLCAicnNpIjogIjM5LjIiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDY5NyIsICJkaWZmIjogIi01Mi42MiIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="SHIB">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SHIB')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">SHIB</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.16%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTFRDIiwgInByaWNlIjogIjM1LjA5IiwgImNoYW5nZSI6ICIrMS4wNyUiLCAicnNpIjogIjM0LjkiLCAibWFjZCI6ICItMy42NzM5IiwgInZ3YXAiOiAiNjUuMDYiLCAiZGlmZiI6ICItNDYuMDciLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="LTC">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LTC')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">LTC</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.07%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQkNIIiwgInByaWNlIjogIjE4NS40MCIsICJjaGFuZ2UiOiAiKzIuODMlIiwgInJzaSI6ICI0My4xIiwgIm1hY2QiOiAiLTEzLjk3OTgiLCAidndhcCI6ICI0MjAuOTQiLCAiZGlmZiI6ICItNTUuOTYiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="BCH">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BCH')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">BCH</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.83%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTkVBUiIsICJwcmljZSI6ICIyLjg2IiwgImNoYW5nZSI6ICItMC42MyUiLCAicnNpIjogIjQ2LjIiLCAibWFjZCI6ICItMC4xNzA4IiwgInZ3YXAiOiAiMi4wOSIsICJkaWZmIjogIjM3LjA5IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="NEAR">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'NEAR')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">NEAR</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.63%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiVU5JIiwgInByaWNlIjogIjQuMDUiLCAiY2hhbmdlIjogIiswLjk3JSIsICJyc2kiOiAiMzEuOCIsICJtYWNkIjogIi0wLjUxNTIiLCAidndhcCI6ICI0LjgxIiwgImRpZmYiOiAiLTE1Ljc5IiwgInNpZ25hbF90eXBlIjogIlNFTEwiLCAiY29sb3IiOiAiI2U1OTg5YiJ9')" data-symbol="UNI">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'UNI')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">UNI</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.97%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUEVQRSIsICJwcmljZSI6ICIwLjAwMDAwMzcwIiwgImNoYW5nZSI6ICIrNS40NCUiLCAicnNpIjogIjU1LjgiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDQ4NyIsICJkaWZmIjogIi0yNC4wMCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="PEPE">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'PEPE')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">PEPE</div>
-            <div class="text-[8px] opacity-80 font-bold">+5.44%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSUNQIiwgInByaWNlIjogIjEuNjQiLCAiY2hhbmdlIjogIiswLjMxJSIsICJyc2kiOiAiMjQuMiIsICJtYWNkIjogIi0wLjE5NDkiLCAidndhcCI6ICIzLjY1IiwgImRpZmYiOiAiLTU1LjEyIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="ICP">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ICP')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ICP</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.31%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVBUIiwgInByaWNlIjogIjAuMzY0IiwgImNoYW5nZSI6ICItMC4xNCUiLCAicnNpIjogIjQ1LjQiLCAibWFjZCI6ICItMC4wNDc3IiwgInZ3YXAiOiAiMS42NyIsICJkaWZmIjogIi03OC4xNSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="APT">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'APT')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">APT</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.14%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSEJBUiIsICJwcmljZSI6ICIwLjA1MDQiLCAiY2hhbmdlIjogIiswLjg2JSIsICJyc2kiOiAiNDYuNCIsICJtYWNkIjogIi0wLjAwMzciLCAidndhcCI6ICIwLjExOCIsICJkaWZmIjogIi01Ny40NiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="HBAR">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'HBAR')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">HBAR</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.86%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRklMIiwgInByaWNlIjogIjAuNDIwIiwgImNoYW5nZSI6ICIrMS4zMyUiLCAicnNpIjogIjIyLjMiLCAibWFjZCI6ICItMC4wNzkwIiwgInZ3YXAiOiAiMS4xNyIsICJkaWZmIjogIi02NC4xMSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="FIL">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'FIL')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">FIL</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.33%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWExNIiwgInByaWNlIjogIjAuMTE5IiwgImNoYW5nZSI6ICItMC40MiUiLCAicnNpIjogIjQwLjIiLCAibWFjZCI6ICItMC4wMDg1IiwgInZ3YXAiOiAiMC4yMjEiLCAiZGlmZiI6ICItNDYuMTIiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="XLM">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'XLM')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">XLM</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.42%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVJCIiwgInByaWNlIjogIjAuMTA4IiwgImNoYW5nZSI6ICItMS40MyUiLCAicnNpIjogIjQ1LjUiLCAibWFjZCI6ICItMC4wMDk2IiwgInZ3YXAiOiAiMC4xOTgiLCAiZGlmZiI6ICItNDUuMzAiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="ARB">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ARB')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ARB</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.43%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQVRPTSIsICJwcmljZSI6ICIxLjA4IiwgImNoYW5nZSI6ICIrMy40NCUiLCAicnNpIjogIjMxLjUiLCAibWFjZCI6ICItMC4wOTA5IiwgInZ3YXAiOiAiMi4wOCIsICJkaWZmIjogIi00Ny45NSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ATOM">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ATOM')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ATOM</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.44%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU1RYIiwgInByaWNlIjogIjAuMjExIiwgImNoYW5nZSI6ICIrMy44NyUiLCAicnNpIjogIjMyLjAiLCAibWFjZCI6ICItMC4wMjI5IiwgInZ3YXAiOiAiMC4zMjUiLCAiZGlmZiI6ICItMzQuOTUiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="STX">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'STX')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">STX</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.87%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiT0tCIiwgInByaWNlIjogIjc1Ljg5IiwgImNoYW5nZSI6ICIrNC40OCUiLCAicnNpIjogIjM4LjYiLCAibWFjZCI6ICItNS41NTY0IiwgInZ3YXAiOiAiMTQ3LjMyIiwgImRpZmYiOiAiLTQ4LjQ5IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="OKB">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'OKB')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">OKB</div>
-            <div class="text-[8px] opacity-80 font-bold">+4.48%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSU1YIiwgInByaWNlIjogIjAuMDc2NyIsICJjaGFuZ2UiOiAiLTAuNTIlIiwgInJzaSI6ICIzMy45IiwgIm1hY2QiOiAiLTAuMDA5MiIsICJ2d2FwIjogIjAuMzgxIiwgImRpZmYiOiAiLTc5Ljg3IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="IMX">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'IMX')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">IMX</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.52%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiS0FTIiwgInByaWNlIjogIjAuMDI1NiIsICJjaGFuZ2UiOiAiLTEuMzMlIiwgInJzaSI6ICI0NC4zIiwgIm1hY2QiOiAiLTAuMDAxNCIsICJ2d2FwIjogIjAuMDQ0NyIsICJkaWZmIjogIi00Mi42MCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="KAS">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'KAS')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">KAS</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.33%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVkVUIiwgInByaWNlIjogIjAuMDA0MDQiLCAiY2hhbmdlIjogIi0wLjAyJSIsICJyc2kiOiAiMzEuMiIsICJtYWNkIjogIi0wLjAwMDQiLCAidndhcCI6ICIwLjAxMTciLCAiZGlmZiI6ICItNjUuNTkiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="VET">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'VET')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">VET</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.02%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTERPIiwgInByaWNlIjogIjAuMjAzIiwgImNoYW5nZSI6ICIrMS45NSUiLCAicnNpIjogIjM0LjEiLCAibWFjZCI6ICItMC4wMjcxIiwgInZ3YXAiOiAiMC41NzIiLCAiZGlmZiI6ICItNjQuNDQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="LDO">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LDO')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">LDO</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.95%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiVElBIiwgInByaWNlIjogIjAuMjYwIiwgImNoYW5nZSI6ICIrMS40NCUiLCAicnNpIjogIjI4LjciLCAibWFjZCI6ICItMC4wMzkzIiwgInZ3YXAiOiAiMC41NDgiLCAiZGlmZiI6ICItNTIuNjQiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="TIA">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TIA')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">TIA</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.44%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiR1JUIiwgInByaWNlIjogIjAuMDE1MCIsICJjaGFuZ2UiOiAiKzIuNDQlIiwgInJzaSI6ICIzOS45IiwgIm1hY2QiOiAiLTAuMDAxMSIsICJ2d2FwIjogIjAuMDQwMCIsICJkaWZmIjogIi02Mi4zMSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="GRT">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GRT')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">GRT</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.44%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0VJIiwgInByaWNlIjogIjAuMDMwOSIsICJjaGFuZ2UiOiAiLTAuMjMlIiwgInJzaSI6ICI0Mi42IiwgIm1hY2QiOiAiLTAuMDAzNCIsICJ2d2FwIjogIjAuMTA3IiwgImRpZmYiOiAiLTcxLjI2IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="SEI">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SEI')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">SEI</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.23%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU1VJIiwgInByaWNlIjogIjAuNTk3IiwgImNoYW5nZSI6ICIrMS43NyUiLCAicnNpIjogIjM0LjAiLCAibWFjZCI6ICItMC4wNTQ2IiwgInZ3YXAiOiAiMS40MiIsICJkaWZmIjogIi01OC4wMCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="SUI">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SUI')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">SUI</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.77%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiT1AiLCAicHJpY2UiOiAiMC4wNjYxIiwgImNoYW5nZSI6ICIrMC41NiUiLCAicnNpIjogIjQyLjUiLCAibWFjZCI6ICItMC4wMDcxIiwgInZ3YXAiOiAiMC4yNDQiLCAiZGlmZiI6ICItNzIuOTEiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="OP">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'OP')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">OP</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.56%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiSU5KIiwgInByaWNlIjogIjUuMzAiLCAiY2hhbmdlIjogIi0wLjI4JSIsICJyc2kiOiAiMzUuMiIsICJtYWNkIjogIi0wLjQ5ODciLCAidndhcCI6ICI1Ljg3IiwgImRpZmYiOiAiLTkuNzAiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="INJ">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'INJ')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">INJ</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.28%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiUlVORSIsICJwcmljZSI6ICIwLjQ1MyIsICJjaGFuZ2UiOiAiKzEuNzUlIiwgInJzaSI6ICI0MC4zIiwgIm1hY2QiOiAiLTAuMDMwOSIsICJ2d2FwIjogIjAuNjIzIiwgImRpZmYiOiAiLTI3LjI2IiwgInNpZ25hbF90eXBlIjogIlNFTEwiLCAiY29sb3IiOiAiI2U1OTg5YiJ9')" data-symbol="RUNE">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RUNE')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">RUNE</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.75%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRkxPS0kiLCAicHJpY2UiOiAiMC4wMDAwMTUwIiwgImNoYW5nZSI6ICIrMS4zNSUiLCAicnNpIjogIjM3LjMiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwNDkyIiwgImRpZmYiOiAiLTY5LjU1IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="FLOKI">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'FLOKI')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">FLOKI</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.35%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiTFVOQyIsICJwcmljZSI6ICIwLjAwMDA0MDYiLCAiY2hhbmdlIjogIiszLjY0JSIsICJyc2kiOiAiNDQuMyIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMDA0ODMiLCAiZGlmZiI6ICItMTUuODQiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="LUNC">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LUNC')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">LUNC</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.64%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiR0FMQSIsICJwcmljZSI6ICIwLjAwMTIzIiwgImNoYW5nZSI6ICIrMS4xNSUiLCAicnNpIjogIjQzLjAiLCAibWFjZCI6ICItMC4wMDAxIiwgInZ3YXAiOiAiMC4wMDQzNCIsICJkaWZmIjogIi03MS43MCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="GALA">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GALA')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">GALA</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.15%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUEVORExFIiwgInByaWNlIjogIjAuOTg1IiwgImNoYW5nZSI6ICItMC40MCUiLCAicnNpIjogIjE5LjciLCAibWFjZCI6ICItMC4xNTU0IiwgInZ3YXAiOiAiMi4wMSIsICJkaWZmIjogIi01MS4wNyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="PENDLE">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'PENDLE')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">PENDLE</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.40%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRFlEWCIsICJwcmljZSI6ICIwLjA1MzUiLCAiY2hhbmdlIjogIiswLjE1JSIsICJyc2kiOiAiMjIuNyIsICJtYWNkIjogIi0wLjAwOTEiLCAidndhcCI6ICIwLjE4MSIsICJkaWZmIjogIi03MC41MSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="DYDX">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DYDX')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">DYDX</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.15%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQUFWRSIsICJwcmljZSI6ICI4NS40NSIsICJjaGFuZ2UiOiAiKzAuMTElIiwgInJzaSI6ICIzNy4wIiwgIm1hY2QiOiAiLTkuMDMxNyIsICJ2d2FwIjogIjE0MC44MCIsICJkaWZmIjogIi0zOS4zMSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="AAVE">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'AAVE')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">AAVE</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.11%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiT1JESSIsICJwcmljZSI6ICIyLjI2IiwgImNoYW5nZSI6ICIrMC42NyUiLCAicnNpIjogIjM2LjAiLCAibWFjZCI6ICItMC4yMTk2IiwgInZ3YXAiOiAiNC42MyIsICJkaWZmIjogIi01MS4wOCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ORDI">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ORDI')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ORDI</div>
             <div class="text-[8px] opacity-80 font-bold">+0.67%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiV0lGIiwgInByaWNlIjogIjAuMTI1IiwgImNoYW5nZSI6ICItMS42NSUiLCAicnNpIjogIjUwLjAiLCAibWFjZCI6ICItMC4wMDcxIiwgInZ3YXAiOiAiMC4zMzciLCAiZGlmZiI6ICItNjIuODAiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="WIF">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVFJYIiwgInByaWNlIjogIjAuMjY2IiwgImNoYW5nZSI6ICIrMC44MyUiLCAicnNpIjogIjE5LjUiLCAibWFjZCI6ICItMC4wMTI5IiwgInZ3YXAiOiAiMC4zMTEiLCAiZGlmZiI6ICItMTQuNTgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="TRX">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TRX')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">TRX</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.83%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTElOSyIsICJwcmljZSI6ICI3LjQ2IiwgImNoYW5nZSI6ICItMS4yMyUiLCAicnNpIjogIjI3LjciLCAibWFjZCI6ICItMC42NjA2IiwgInZ3YXAiOiAiMTIuODgiLCAiZGlmZiI6ICItNDIuMTIiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="LINK">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LINK')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">LINK</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.23%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0hJQiIsICJwcmljZSI6ICIwLjAwMDAwMzMyIiwgImNoYW5nZSI6ICIrMi44NCUiLCAicnNpIjogIjQwLjAiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDY5NyIsICJkaWZmIjogIi01Mi4yOCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="SHIB">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SHIB')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">SHIB</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.84%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTFRDIiwgInByaWNlIjogIjM0Ljg0IiwgImNoYW5nZSI6ICIrMC4zNSUiLCAicnNpIjogIjM0LjEiLCAibWFjZCI6ICItMy42OTM5IiwgInZ3YXAiOiAiNjQuOTkiLCAiZGlmZiI6ICItNDYuNDAiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="LTC">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LTC')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">LTC</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.35%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQkNIIiwgInByaWNlIjogIjE4Ny4zMCIsICJjaGFuZ2UiOiAiKzMuODglIiwgInJzaSI6ICI0NC4xIiwgIm1hY2QiOiAiLTEzLjgyODIiLCAidndhcCI6ICI0MjAuNjgiLCAiZGlmZiI6ICItNTUuNDgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="BCH">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BCH')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">BCH</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.88%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTkVBUiIsICJwcmljZSI6ICIyLjg1IiwgImNoYW5nZSI6ICItMC45OSUiLCAicnNpIjogIjQ1LjkiLCAibWFjZCI6ICItMC4xNzE2IiwgInZ3YXAiOiAiMi4wOSIsICJkaWZmIjogIjM2LjM4IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="NEAR">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'NEAR')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">NEAR</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.99%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVU5JIiwgInByaWNlIjogIjMuOTQiLCAiY2hhbmdlIjogIi0xLjcyJSIsICJyc2kiOiAiMjkuNiIsICJtYWNkIjogIi0wLjUyMzkiLCAidndhcCI6ICI0LjgwIiwgImRpZmYiOiAiLTE3Ljk0IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="UNI">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'UNI')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">UNI</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.72%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUEVQRSIsICJwcmljZSI6ICIwLjAwMDAwMzY0IiwgImNoYW5nZSI6ICIrMy43OSUiLCAicnNpIjogIjU0LjYiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDQ4NiIsICJkaWZmIjogIi0yNS4wNyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="PEPE">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'PEPE')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">PEPE</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.79%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSUNQIiwgInByaWNlIjogIjEuNjQiLCAiY2hhbmdlIjogIiswLjM3JSIsICJyc2kiOiAiMjQuMyIsICJtYWNkIjogIi0wLjE5NDgiLCAidndhcCI6ICIzLjY1IiwgImRpZmYiOiAiLTU1LjA5IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="ICP">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ICP')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ICP</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.37%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVBUIiwgInByaWNlIjogIjAuMzU3IiwgImNoYW5nZSI6ICItMS45NSUiLCAicnNpIjogIjQzLjkiLCAibWFjZCI6ICItMC4wNDgyIiwgInZ3YXAiOiAiMS42NyIsICJkaWZmIjogIi03OC41NCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="APT">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'APT')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">APT</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.95%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSEJBUiIsICJwcmljZSI6ICIwLjA1MDIiLCAiY2hhbmdlIjogIiswLjQ2JSIsICJyc2kiOiAiNDYuMCIsICJtYWNkIjogIi0wLjAwMzciLCAidndhcCI6ICIwLjExOCIsICJkaWZmIjogIi01Ny41NyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="HBAR">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'HBAR')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">HBAR</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.46%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRklMIiwgInByaWNlIjogIjAuNDA5IiwgImNoYW5nZSI6ICItMS4yMSUiLCAicnNpIjogIjIwLjAiLCAibWFjZCI6ICItMC4wNzk4IiwgInZ3YXAiOiAiMS4xNyIsICJkaWZmIjogIi02NC45OSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="FIL">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'FIL')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">FIL</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.21%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWExNIiwgInByaWNlIjogIjAuMTIzIiwgImNoYW5nZSI6ICIrMy4xNyUiLCAicnNpIjogIjQ0LjQiLCAibWFjZCI6ICItMC4wMDgyIiwgInZ3YXAiOiAiMC4yMjEiLCAiZGlmZiI6ICItNDQuMDgiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="XLM">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'XLM')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">XLM</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.17%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVJCIiwgInByaWNlIjogIjAuMTA1IiwgImNoYW5nZSI6ICItMy43MyUiLCAicnNpIjogIjQzLjQiLCAibWFjZCI6ICItMC4wMDk4IiwgInZ3YXAiOiAiMC4xOTgiLCAiZGlmZiI6ICItNDYuNTciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="ARB">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ARB')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ARB</div>
+            <div class="text-[8px] opacity-80 font-bold">-3.73%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVRPTSIsICJwcmljZSI6ICIxLjA0IiwgImNoYW5nZSI6ICItMC42NyUiLCAicnNpIjogIjI2LjMiLCAibWFjZCI6ICItMC4wOTQ0IiwgInZ3YXAiOiAiMi4wOCIsICJkaWZmIjogIi01MC4wMCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ATOM">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ATOM')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ATOM</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.67%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU1RYIiwgInByaWNlIjogIjAuMjEzIiwgImNoYW5nZSI6ICIrNC43MSUiLCAicnNpIjogIjMyLjkiLCAibWFjZCI6ICItMC4wMjI4IiwgInZ3YXAiOiAiMC4zMjUiLCAiZGlmZiI6ICItMzQuNDIiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="STX">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'STX')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">STX</div>
+            <div class="text-[8px] opacity-80 font-bold">+4.71%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiT0tCIiwgInByaWNlIjogIjc1LjMxIiwgImNoYW5nZSI6ICIrMy42OCUiLCAicnNpIjogIjM3LjYiLCAibWFjZCI6ICItNS42MDI4IiwgInZ3YXAiOiAiMTQ3LjMxIiwgImRpZmYiOiAiLTQ4Ljg4IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="OKB">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'OKB')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">OKB</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.68%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSU1YIiwgInByaWNlIjogIjAuMDc1MCIsICJjaGFuZ2UiOiAiLTIuNzclIiwgInJzaSI6ICIzMi40IiwgIm1hY2QiOiAiLTAuMDA5MyIsICJ2d2FwIjogIjAuMzgxIiwgImRpZmYiOiAiLTgwLjMyIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="IMX">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'IMX')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">IMX</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.77%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiS0FTIiwgInByaWNlIjogIjAuMDI2NiIsICJjaGFuZ2UiOiAiKzIuMzklIiwgInJzaSI6ICI0OC42IiwgIm1hY2QiOiAiLTAuMDAxMyIsICJ2d2FwIjogIjAuMDQ0NyIsICJkaWZmIjogIi00MC40MiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="KAS">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'KAS')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">KAS</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.39%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVkVUIiwgInByaWNlIjogIjAuMDA0MDEiLCAiY2hhbmdlIjogIi0wLjc3JSIsICJyc2kiOiAiMzAuOCIsICJtYWNkIjogIi0wLjAwMDQiLCAidndhcCI6ICIwLjAxMTciLCAiZGlmZiI6ICItNjUuODMiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="VET">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'VET')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">VET</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.77%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTERPIiwgInByaWNlIjogIjAuMTk5IiwgImNoYW5nZSI6ICItMC4xMCUiLCAicnNpIjogIjMxLjciLCAibWFjZCI6ICItMC4wMjc0IiwgInZ3YXAiOiAiMC41NzIiLCAiZGlmZiI6ICItNjUuMTQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="LDO">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LDO')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">LDO</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.10%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiVElBIiwgInByaWNlIjogIjAuMjUxIiwgImNoYW5nZSI6ICItMi4wNyUiLCAicnNpIjogIjI2LjQiLCAibWFjZCI6ICItMC4wNDAwIiwgInZ3YXAiOiAiMC41NDgiLCAiZGlmZiI6ICItNTQuMjUiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="TIA">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TIA')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">TIA</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.07%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiR1JUIiwgInByaWNlIjogIjAuMDE1MCIsICJjaGFuZ2UiOiAiKzEuOTAlIiwgInJzaSI6ICIzOS4zIiwgIm1hY2QiOiAiLTAuMDAxMSIsICJ2d2FwIjogIjAuMDQwMCIsICJkaWZmIjogIi02Mi41MCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="GRT">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GRT')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">GRT</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.90%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0VJIiwgInByaWNlIjogIjAuMDMxMCIsICJjaGFuZ2UiOiAiLTAuMDMlIiwgInJzaSI6ICI0Mi43IiwgIm1hY2QiOiAiLTAuMDAzNCIsICJ2d2FwIjogIjAuMTA3IiwgImRpZmYiOiAiLTcxLjIwIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="SEI">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SEI')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">SEI</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.03%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU1VJIiwgInByaWNlIjogIjAuNTkxIiwgImNoYW5nZSI6ICIrMC42OCUiLCAicnNpIjogIjMyLjIiLCAibWFjZCI6ICItMC4wNTUyIiwgInZ3YXAiOiAiMS40MiIsICJkaWZmIjogIi01OC40MCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="SUI">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SUI')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">SUI</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.68%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiT1AiLCAicHJpY2UiOiAiMC4wNjM3IiwgImNoYW5nZSI6ICItMy4wNyUiLCAicnNpIjogIjM5LjAiLCAibWFjZCI6ICItMC4wMDczIiwgInZ3YXAiOiAiMC4yNDQiLCAiZGlmZiI6ICItNzMuODkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="OP">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'OP')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">OP</div>
+            <div class="text-[8px] opacity-80 font-bold">-3.07%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiSU5KIiwgInByaWNlIjogIjUuMjkiLCAiY2hhbmdlIjogIi0wLjQ3JSIsICJyc2kiOiAiMzUuMSIsICJtYWNkIjogIi0wLjQ5OTUiLCAidndhcCI6ICI1Ljg3IiwgImRpZmYiOiAiLTkuODYiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="INJ">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'INJ')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">INJ</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.47%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiUlVORSIsICJwcmljZSI6ICIwLjQ0MyIsICJjaGFuZ2UiOiAiLTAuNDMlIiwgInJzaSI6ICIzOC42IiwgIm1hY2QiOiAiLTAuMDMxNyIsICJ2d2FwIjogIjAuNjIzIiwgImRpZmYiOiAiLTI4LjgxIiwgInNpZ25hbF90eXBlIjogIlNFTEwiLCAiY29sb3IiOiAiI2U1OTg5YiJ9')" data-symbol="RUNE">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RUNE')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">RUNE</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.43%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRkxPS0kiLCAicHJpY2UiOiAiMC4wMDAwMTQ1IiwgImNoYW5nZSI6ICItMi4wMyUiLCAicnNpIjogIjMzLjciLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwNDkyIiwgImRpZmYiOiAiLTcwLjU0IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="FLOKI">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'FLOKI')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">FLOKI</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.03%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiTFVOQyIsICJwcmljZSI6ICIwLjAwMDA0MDIiLCAiY2hhbmdlIjogIisyLjQyJSIsICJyc2kiOiAiNDMuMCIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMDA0ODMiLCAiZGlmZiI6ICItMTYuODQiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="LUNC">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LUNC')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">LUNC</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.42%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiR0FMQSIsICJwcmljZSI6ICIwLjAwMTIxIiwgImNoYW5nZSI6ICIrMC4wOCUiLCAicnNpIjogIjQyLjEiLCAibWFjZCI6ICItMC4wMDAxIiwgInZ3YXAiOiAiMC4wMDQzNCIsICJkaWZmIjogIi03MS45OCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="GALA">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GALA')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">GALA</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.08%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUEVORExFIiwgInByaWNlIjogIjAuOTQwIiwgImNoYW5nZSI6ICItNC45NSUiLCAicnNpIjogIjE4LjIiLCAibWFjZCI6ICItMC4xNTkwIiwgInZ3YXAiOiAiMi4wMSIsICJkaWZmIjogIi01My4yOCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="PENDLE">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'PENDLE')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">PENDLE</div>
+            <div class="text-[8px] opacity-80 font-bold">-4.95%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRFlEWCIsICJwcmljZSI6ICIwLjA1MjYiLCAiY2hhbmdlIjogIi0xLjQwJSIsICJyc2kiOiAiMjIuMCIsICJtYWNkIjogIi0wLjAwOTIiLCAidndhcCI6ICIwLjE4MSIsICJkaWZmIjogIi03MC45MyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="DYDX">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DYDX')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">DYDX</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.40%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQUFWRSIsICJwcmljZSI6ICI4NS4xMCIsICJjaGFuZ2UiOiAiLTAuMzAlIiwgInJzaSI6ICIzNi43IiwgIm1hY2QiOiAiLTkuMDU5NiIsICJ2d2FwIjogIjE0MC44MCIsICJkaWZmIjogIi0zOS41NiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="AAVE">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'AAVE')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">AAVE</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.30%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiT1JESSIsICJwcmljZSI6ICIyLjI2IiwgImNoYW5nZSI6ICIrMC41MyUiLCAicnNpIjogIjM1LjkiLCAibWFjZCI6ICItMC4yMTk4IiwgInZ3YXAiOiAiNC42MiIsICJkaWZmIjogIi01MS4xMyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ORDI">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ORDI')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ORDI</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.53%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiV0lGIiwgInByaWNlIjogIjAuMTI1IiwgImNoYW5nZSI6ICItMS43MiUiLCAicnNpIjogIjQ5LjkiLCAibWFjZCI6ICItMC4wMDcxIiwgInZ3YXAiOiAiMC4zMzciLCAiZGlmZiI6ICItNjIuODIiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="WIF">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'WIF')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">WIF</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.65%</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.72%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQk9OSyIsICJwcmljZSI6ICIwLjAwMDAwMTk2IiwgImNoYW5nZSI6ICIrNC44MSUiLCAicnNpIjogIjM5LjYiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDc1MCIsICJkaWZmIjogIi03My44NiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="BONK">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQk9OSyIsICJwcmljZSI6ICIwLjAwMDAwMTk0IiwgImNoYW5nZSI6ICIrMy43OSUiLCAicnNpIjogIjM4LjUiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDc1MCIsICJkaWZmIjogIi03NC4wOSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="BONK">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BONK')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">BONK</div>
-            <div class="text-[8px] opacity-80 font-bold">+4.81%</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.79%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUFlUSCIsICJwcmljZSI6ICIwLjA0MTciLCAiY2hhbmdlIjogIi0wLjk1JSIsICJyc2kiOiAiMzIuNSIsICJtYWNkIjogIi0wLjAwNDkiLCAidndhcCI6ICIwLjA2MjUiLCAiZGlmZiI6ICItMzMuMjgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="PYTH">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUFlUSCIsICJwcmljZSI6ICIwLjA0MTAiLCAiY2hhbmdlIjogIi0yLjczJSIsICJyc2kiOiAiMzEuNiIsICJtYWNkIjogIi0wLjAwNDkiLCAidndhcCI6ICIwLjA2MjUiLCAiZGlmZiI6ICItMzQuNDYiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="PYTH">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'PYTH')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">PYTH</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.95%</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.73%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiSlVQIiwgInByaWNlIjogIjAuMjExIiwgImNoYW5nZSI6ICIrMC4wMCUiLCAicnNpIjogIjQxLjciLCAibWFjZCI6ICItMC4wMTIxIiwgInZ3YXAiOiAiMC4yNDMiLCAiZGlmZiI6ICItMTMuMzAiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="JUP">
+        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiSlVQIiwgInByaWNlIjogIjAuMjAxIiwgImNoYW5nZSI6ICItNC42OCUiLCAicnNpIjogIjM5LjMiLCAibWFjZCI6ICItMC4wMTI5IiwgInZ3YXAiOiAiMC4yNDMiLCAiZGlmZiI6ICItMTcuMzUiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="JUP">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'JUP')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">JUP</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.00%</div>
+            <div class="text-[8px] opacity-80 font-bold">-4.68%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRkVUIiwgInByaWNlIjogIjAuMDk0NiIsICJjaGFuZ2UiOiAiLTAuNjMlIiwgInJzaSI6ICIzNy4xIiwgIm1hY2QiOiAiLTAuMDExOCIsICJ2d2FwIjogIjAuMjI4IiwgImRpZmYiOiAiLTU4LjU1IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="FET">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRkVUIiwgInByaWNlIjogIjAuMDkzMCIsICJjaGFuZ2UiOiAiLTIuMzElIiwgInJzaSI6ICIzNi4xIiwgIm1hY2QiOiAiLTAuMDEyMCIsICJ2d2FwIjogIjAuMjI3IiwgImRpZmYiOiAiLTU5LjExIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="FET">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'FET')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">FET</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.63%</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.31%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRUdMRCIsICJwcmljZSI6ICIxLjg2IiwgImNoYW5nZSI6ICIrMS43NSUiLCAicnNpIjogIjMzLjMiLCAibWFjZCI6ICItMC4yNjcyIiwgInZ3YXAiOiAiNi40OCIsICJkaWZmIjogIi03MS4yNSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="EGLD">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'EGLD')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">EGLD</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.75%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRkxPVyIsICJwcmljZSI6ICIwLjAxMTYiLCAiY2hhbmdlIjogIisxLjg0JSIsICJyc2kiOiAiMjYuNSIsICJtYWNkIjogIi0wLjAwMjIiLCAidndhcCI6ICIwLjA2NTciLCAiZGlmZiI6ICItODIuMzAiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="FLOW">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRkxPVyIsICJwcmljZSI6ICIwLjAxMjAiLCAiY2hhbmdlIjogIis1Ljc4JSIsICJyc2kiOiAiMzAuNyIsICJtYWNkIjogIi0wLjAwMjEiLCAidndhcCI6ICIwLjA2NTYiLCAiZGlmZiI6ICItODEuNjAiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="FLOW">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'FLOW')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">FLOW</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.84%</div>
+            <div class="text-[8px] opacity-80 font-bold">+5.78%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUlOQSIsICJwcmljZSI6ICIwLjA0MTAiLCAiY2hhbmdlIjogIisxLjgxJSIsICJyc2kiOiAiNTAuNSIsICJtYWNkIjogIi0wLjAwMzgiLCAidndhcCI6ICIwLjExMSIsICJkaWZmIjogIi02My4yNiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MINA">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUlOQSIsICJwcmljZSI6ICIwLjAzOTQiLCAiY2hhbmdlIjogIi0yLjExJSIsICJyc2kiOiAiNDcuMSIsICJtYWNkIjogIi0wLjAwNDAiLCAidndhcCI6ICIwLjExMSIsICJkaWZmIjogIi02NC42NyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MINA">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MINA')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">MINA</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.81%</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.11%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUU5UIiwgInByaWNlIjogIjEyMC40MyIsICJjaGFuZ2UiOiAiKzAuMTclIiwgInJzaSI6ICIyNS43IiwgIm1hY2QiOiAiLTEyLjkwMjUiLCAidndhcCI6ICIxMDUuMjYiLCAiZGlmZiI6ICIxNC40MSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="QNT">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUU5UIiwgInByaWNlIjogIjExNy42NyIsICJjaGFuZ2UiOiAiLTIuMTMlIiwgInJzaSI6ICIyNC42IiwgIm1hY2QiOiAiLTEzLjEyMjciLCAidndhcCI6ICIxMDUuMjciLCAiZGlmZiI6ICIxMS43OCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="QNT">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'QNT')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">QNT</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.17%</div>
+            <div class="text-[8px] opacity-80 font-bold">-2.13%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQVhTIiwgInByaWNlIjogIjAuNTI3IiwgImNoYW5nZSI6ICIrMS4xOSUiLCAicnNpIjogIjM0LjkiLCAibWFjZCI6ICItMC4wNjY1IiwgInZ3YXAiOiAiMS42MyIsICJkaWZmIjogIi02Ny42MSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="AXS">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQVhTIiwgInByaWNlIjogIjAuNTIwIiwgImNoYW5nZSI6ICItMC4yMSUiLCAicnNpIjogIjMzLjYiLCAibWFjZCI6ICItMC4wNjcwIiwgInZ3YXAiOiAiMS42MyIsICJkaWZmIjogIi02OC4wNiIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="AXS">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'AXS')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">AXS</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.19%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.21%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQ0haIiwgInByaWNlIjogIjAuMDA3MzciLCAiY2hhbmdlIjogIisxLjk0JSIsICJyc2kiOiAiMzIuNyIsICJtYWNkIjogIi0wLjAwMDkiLCAidndhcCI6ICIwLjAzOTUiLCAiZGlmZiI6ICItODEuMzgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="CHZ">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ0haIiwgInByaWNlIjogIjAuMDA3MTIiLCAiY2hhbmdlIjogIi0xLjUyJSIsICJyc2kiOiAiMjkuOSIsICJtYWNkIjogIi0wLjAwMDkiLCAidndhcCI6ICIwLjAzOTUiLCAiZGlmZiI6ICItODIuMDEiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="CHZ">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CHZ')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">CHZ</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.94%</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.52%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUFOQSIsICJwcmljZSI6ICIwLjA1MTQiLCAiY2hhbmdlIjogIisyLjAyJSIsICJyc2kiOiAiNDAuMCIsICJtYWNkIjogIi0wLjAwNDYiLCAidndhcCI6ICIwLjE1NSIsICJkaWZmIjogIi02Ni44OCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MANA">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUFOQSIsICJwcmljZSI6ICIwLjA1MTEiLCAiY2hhbmdlIjogIisxLjQ3JSIsICJyc2kiOiAiMzkuNCIsICJtYWNkIjogIi0wLjAwNDciLCAidndhcCI6ICIwLjE1NSIsICJkaWZmIjogIi02Ny4wNSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MANA">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MANA')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">MANA</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.02%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.47%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0FORCIsICJwcmljZSI6ICIwLjAyOTEiLCAiY2hhbmdlIjogIiswLjczJSIsICJyc2kiOiAiMzguNiIsICJtYWNkIjogIi0wLjAwMzEiLCAidndhcCI6ICIwLjExMyIsICJkaWZmIjogIi03NC4yNiIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="SAND">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0FORCIsICJwcmljZSI6ICIwLjAyODUiLCAiY2hhbmdlIjogIi0xLjQ1JSIsICJyc2kiOiAiMzcuMCIsICJtYWNkIjogIi0wLjAwMzIiLCAidndhcCI6ICIwLjExMyIsICJkaWZmIjogIi03NC44MCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="SAND">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SAND')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">SAND</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.73%</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.45%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiWFRaIiwgInByaWNlIjogIjAuMjAxIiwgImNoYW5nZSI6ICIrMy4zMyUiLCAicnNpIjogIjQzLjUiLCAibWFjZCI6ICItMC4wMTA5IiwgInZ3YXAiOiAiMC40NjgiLCAiZGlmZiI6ICItNTcuMDMiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="XTZ">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiWFRaIiwgInByaWNlIjogIjAuMTk2IiwgImNoYW5nZSI6ICIrMC41MSUiLCAicnNpIjogIjM5LjkiLCAibWFjZCI6ICItMC4wMTEzIiwgInZ3YXAiOiAiMC40NjgiLCAiZGlmZiI6ICItNTguMTkiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="XTZ">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'XTZ')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">XTZ</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.33%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.51%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSU9UQSIsICJwcmljZSI6ICIwLjAyODUiLCAiY2hhbmdlIjogIi0xLjQxJSIsICJyc2kiOiAiNDAuNyIsICJtYWNkIjogIi0wLjAwMjAiLCAidndhcCI6ICIwLjA4NjIiLCAiZGlmZiI6ICItNjYuODYiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="IOTA">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSU9UQSIsICJwcmljZSI6ICIwLjAyNjgiLCAiY2hhbmdlIjogIi03LjI0JSIsICJyc2kiOiAiMzYuNiIsICJtYWNkIjogIi0wLjAwMjEiLCAidndhcCI6ICIwLjA4NjIiLCAiZGlmZiI6ICItNjguODEiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="IOTA">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'IOTA')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">IOTA</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.41%</div>
+            <div class="text-[8px] opacity-80 font-bold">-7.24%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiS0FWQSIsICJwcmljZSI6ICIwLjAyMjEiLCAiY2hhbmdlIjogIiswLjUwJSIsICJyc2kiOiAiNDIuNiIsICJtYWNkIjogIi0wLjAwNjciLCAidndhcCI6ICIwLjA5NzMiLCAiZGlmZiI6ICItNzcuMjgiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="KAVA">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiS0FWQSIsICJwcmljZSI6ICIwLjAyMjMiLCAiY2hhbmdlIjogIisxLjczJSIsICJyc2kiOiAiNDMuNyIsICJtYWNkIjogIi0wLjAwNjciLCAidndhcCI6ICIwLjA5NzIiLCAiZGlmZiI6ICItNzYuOTkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="KAVA">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'KAVA')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">KAVA</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.50%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.73%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQ0FLRSIsICJwcmljZSI6ICIxLjM2IiwgImNoYW5nZSI6ICItMC40NCUiLCAicnNpIjogIjMyLjEiLCAibWFjZCI6ICItMC4xMTM3IiwgInZ3YXAiOiAiMi4yOSIsICJkaWZmIjogIi00MC40OSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="CAKE">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ0FLRSIsICJwcmljZSI6ICIxLjMyIiwgImNoYW5nZSI6ICItMy41MCUiLCAicnNpIjogIjMwLjAiLCAibWFjZCI6ICItMC4xMTcxIiwgInZ3YXAiOiAiMi4yOSIsICJkaWZmIjogIi00Mi4zMSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="CAKE">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CAKE')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">CAKE</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.44%</div>
+            <div class="text-[8px] opacity-80 font-bold">-3.50%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQVNUUiIsICJwcmljZSI6ICIwLjAwMzY2IiwgImNoYW5nZSI6ICIrMy41NiUiLCAicnNpIjogIjMxLjkiLCAibWFjZCI6ICItMC4wMDA0IiwgInZ3YXAiOiAiMC4wMTE1IiwgImRpZmYiOiAiLTY4LjM1IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="ASTR">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQVNUUiIsICJwcmljZSI6ICIwLjAwMzY1IiwgImNoYW5nZSI6ICIrMy4yOCUiLCAicnNpIjogIjMxLjUiLCAibWFjZCI6ICItMC4wMDA0IiwgInZ3YXAiOiAiMC4wMTE1IiwgImRpZmYiOiAiLTY4LjQyIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="ASTR">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ASTR')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ASTR</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.56%</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.28%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWklMIiwgInByaWNlIjogIjAuMDAwNzQ3IiwgImNoYW5nZSI6ICIrMS42MyUiLCAicnNpIjogIjQzLjkiLCAibWFjZCI6ICItMC4wMDAyIiwgInZ3YXAiOiAiMC4wMDQ3MyIsICJkaWZmIjogIi04NC4yNCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ZIL">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWklMIiwgInByaWNlIjogIjAuMDAwNzMxIiwgImNoYW5nZSI6ICItMC41NCUiLCAicnNpIjogIjQyLjMiLCAibWFjZCI6ICItMC4wMDAyIiwgInZ3YXAiOiAiMC4wMDQ3MyIsICJkaWZmIjogIi04NC41NSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ZIL">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ZIL')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ZIL</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.63%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.54%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUVRVTSIsICJwcmljZSI6ICIwLjU3OCIsICJjaGFuZ2UiOiAiKzAuMzYlIiwgInJzaSI6ICI0MS4zIiwgIm1hY2QiOiAiLTAuMDMzNCIsICJ2d2FwIjogIjEuNDkiLCAiZGlmZiI6ICItNjEuMTQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="QTUM">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUVRVTSIsICJwcmljZSI6ICIwLjU3NCIsICJjaGFuZ2UiOiAiLTAuMzUlIiwgInJzaSI6ICI0MC42IiwgIm1hY2QiOiAiLTAuMDMzNyIsICJ2d2FwIjogIjEuNDkiLCAiZGlmZiI6ICItNjEuNDEiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="QTUM">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'QTUM')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">QTUM</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.36%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.35%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiR0xNUiIsICJwcmljZSI6ICIwLjAwNDkyIiwgImNoYW5nZSI6ICItMC4zNCUiLCAicnNpIjogIjE5LjgiLCAibWFjZCI6ICItMC4wMDA2IiwgInZ3YXAiOiAiMC4wMTkzIiwgImRpZmYiOiAiLTc0LjU2IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="GLMR">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiR0xNUiIsICJwcmljZSI6ICIwLjAwNDY1IiwgImNoYW5nZSI6ICItNS44NyUiLCAicnNpIjogIjE3LjkiLCAibWFjZCI6ICItMC4wMDA2IiwgInZ3YXAiOiAiMC4wMTkzIiwgImRpZmYiOiAiLTc1Ljk1IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="GLMR">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GLMR')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">GLMR</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.34%</div>
+            <div class="text-[8px] opacity-80 font-bold">-5.87%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQU5LUiIsICJwcmljZSI6ICIwLjAwMjYwIiwgImNoYW5nZSI6ICIrMS4yOCUiLCAicnNpIjogIjMzLjAiLCAibWFjZCI6ICItMC4wMDAyIiwgInZ3YXAiOiAiMC4wMDYyMCIsICJkaWZmIjogIi01OC4wNCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ANKR">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQU5LUiIsICJwcmljZSI6ICIwLjAwMjYxIiwgImNoYW5nZSI6ICIrMS41MiUiLCAicnNpIjogIjMzLjMiLCAibWFjZCI6ICItMC4wMDAyIiwgInZ3YXAiOiAiMC4wMDYyMCIsICJkaWZmIjogIi01Ny45MyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ANKR">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ANKR')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ANKR</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.28%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.52%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUk9TRSIsICJwcmljZSI6ICIwLjAwMzUwIiwgImNoYW5nZSI6ICIrMS40MiUiLCAicnNpIjogIjMxLjUiLCAibWFjZCI6ICItMC4wMDA1IiwgInZ3YXAiOiAiMC4wMTM5IiwgImRpZmYiOiAiLTc0Ljk2IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="ROSE">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUk9TRSIsICJwcmljZSI6ICIwLjAwMzQyIiwgImNoYW5nZSI6ICItMC43MiUiLCAicnNpIjogIjI5LjYiLCAibWFjZCI6ICItMC4wMDA1IiwgInZ3YXAiOiAiMC4wMTM5IiwgImRpZmYiOiAiLTc1LjQ3IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="ROSE">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ROSE')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ROSE</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.42%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.72%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSU9UWCIsICJwcmljZSI6ICIwLjAwMTk1IiwgImNoYW5nZSI6ICIrMS44OCUiLCAicnNpIjogIjM0LjMiLCAibWFjZCI6ICItMC4wMDAyIiwgInZ3YXAiOiAiMC4wMDY5NiIsICJkaWZmIjogIi03MS45NyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="IOTX">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSU9UWCIsICJwcmljZSI6ICIwLjAwMTkxIiwgImNoYW5nZSI6ICIrMC4xMCUiLCAicnNpIjogIjMyLjYiLCAibWFjZCI6ICItMC4wMDAyIiwgInZ3YXAiOiAiMC4wMDY5NiIsICJkaWZmIjogIi03Mi40MyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="IOTX">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'IOTX')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">IOTX</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.88%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.10%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiWkVDIiwgInByaWNlIjogIjc5NC43MyIsICJjaGFuZ2UiOiAiLTIuODklIiwgInJzaSI6ICI1MS4yIiwgIm1hY2QiOiAiLTQ2LjQzNTEiLCAidndhcCI6ICIzMzEuNDQiLCAiZGlmZiI6ICIxMzkuNzgiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="ZEC">
+        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiWkVDIiwgInByaWNlIjogIjczOS44MiIsICJjaGFuZ2UiOiAiLTkuNjAlIiwgInJzaSI6ICI0Ny43IiwgIm1hY2QiOiAiLTUwLjgxNTQiLCAidndhcCI6ICIzMzEuNDciLCAiZGlmZiI6ICIxMjMuMjAiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="ZEC">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ZEC')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ZEC</div>
-            <div class="text-[8px] opacity-80 font-bold">-2.89%</div>
+            <div class="text-[8px] opacity-80 font-bold">-9.60%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiV0xEIiwgInByaWNlIjogIjAuMjEwIiwgImNoYW5nZSI6ICIrMi4zOCUiLCAicnNpIjogIjM2LjMiLCAibWFjZCI6ICItMC4wMzAxIiwgInZ3YXAiOiAiMC40NjgiLCAiZGlmZiI6ICItNTUuMDMiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="WLD">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiV0xEIiwgInByaWNlIjogIjAuMjA1IiwgImNoYW5nZSI6ICItMC4xNSUiLCAicnNpIjogIjMzLjEiLCAibWFjZCI6ICItMC4wMzA1IiwgInZ3YXAiOiAiMC40NjciLCAiZGlmZiI6ICItNTYuMDciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="WLD">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'WLD')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">WLD</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.38%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.15%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU1RSSyIsICJwcmljZSI6ICIwLjA2NjQiLCAiY2hhbmdlIjogIisxMy45MCUiLCAicnNpIjogIjc1LjYiLCAibWFjZCI6ICIwLjAwMzkiLCAidndhcCI6ICIwLjEwMSIsICJkaWZmIjogIi0zNC44MiIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="STRK">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU1RSSyIsICJwcmljZSI6ICIwLjA1MDkiLCAiY2hhbmdlIjogIi0xMi43NSUiLCAicnNpIjogIjY0LjMiLCAibWFjZCI6ICIwLjAwMjciLCAidndhcCI6ICIwLjEwMSIsICJkaWZmIjogIi00OS44MyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="STRK">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'STRK')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">STRK</div>
-            <div class="text-[8px] opacity-80 font-bold">+13.90%</div>
+            <div class="text-[8px] opacity-80 font-bold">-12.75%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRFlNIiwgInByaWNlIjogIjAuMDA4NzkiLCAiY2hhbmdlIjogIisyLjkzJSIsICJyc2kiOiAiMjguOCIsICJtYWNkIjogIi0wLjAwMTMiLCAidndhcCI6ICIwLjA1NzgiLCAiZGlmZiI6ICItODQuNzkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="DYM">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiRFlNIiwgInByaWNlIjogIjAuMDA4OTUiLCAiY2hhbmdlIjogIis0LjgwJSIsICJyc2kiOiAiMzAuOCIsICJtYWNkIjogIi0wLjAwMTMiLCAidndhcCI6ICIwLjA1NzciLCAiZGlmZiI6ICItODQuNTAiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="DYM">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DYM')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">DYM</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.93%</div>
+            <div class="text-[8px] opacity-80 font-bold">+4.80%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUFOVEEiLCAicHJpY2UiOiAiMC4wMjc2IiwgImNoYW5nZSI6ICIrMi40MSUiLCAicnNpIjogIjI2LjQiLCAibWFjZCI6ICItMC4wMDU3IiwgInZ3YXAiOiAiMC4wOTc5IiwgImRpZmYiOiAiLTcxLjc5IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="MANTA">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUFOVEEiLCAicHJpY2UiOiAiMC4wMjc2IiwgImNoYW5nZSI6ICIrMi40MSUiLCAicnNpIjogIjI2LjQiLCAibWFjZCI6ICItMC4wMDU3IiwgInZ3YXAiOiAiMC4wOTc4IiwgImRpZmYiOiAiLTcxLjc4IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="MANTA">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MANTA')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">MANTA</div>
             <div class="text-[8px] opacity-80 font-bold">+2.41%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUk9OIiwgInByaWNlIjogIjAuMDI5NyIsICJjaGFuZ2UiOiAiKzEuMTUlIiwgInJzaSI6ICIzNS4zIiwgIm1hY2QiOiAiLTAuMDAzOCIsICJ2d2FwIjogIjAuMDkzMCIsICJkaWZmIjogIi02OC4wMSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="RON">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUk9OIiwgInByaWNlIjogIjAuMDI5NyIsICJjaGFuZ2UiOiAiKzEuMDIlIiwgInJzaSI6ICIzNS4yIiwgIm1hY2QiOiAiLTAuMDAzOCIsICJ2d2FwIjogIjAuMDkyOCIsICJkaWZmIjogIi02Ny45OCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="RON">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RON')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">RON</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.15%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.02%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUElYRUwiLCAicHJpY2UiOiAiMC4wMDI0MCIsICJjaGFuZ2UiOiAiLTAuNTglIiwgInJzaSI6ICIzNi4yIiwgIm1hY2QiOiAiLTAuMDAwNCIsICJ2d2FwIjogIjAuMDA5MDQiLCAiZGlmZiI6ICItNzMuNDEiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="PIXEL">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUElYRUwiLCAicHJpY2UiOiAiMC4wMDIzOSIsICJjaGFuZ2UiOiAiLTAuOTklIiwgInJzaSI6ICIzNi4wIiwgIm1hY2QiOiAiLTAuMDAwNCIsICJ2d2FwIjogIjAuMDA5MDMiLCAiZGlmZiI6ICItNzMuNDkiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="PIXEL">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'PIXEL')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">PIXEL</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.58%</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.99%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiQ0tCIiwgInByaWNlIjogIjAuMDAxNjciLCAiY2hhbmdlIjogIisxNi40NSUiLCAicnNpIjogIjc0LjkiLCAibWFjZCI6ICIwLjAwMDEiLCAidndhcCI6ICIwLjAwMjA2IiwgImRpZmYiOiAiLTE4Ljg5IiwgInNpZ25hbF90eXBlIjogIlNFTEwiLCAiY29sb3IiOiAiI2U1OTg5YiJ9')" data-symbol="CKB">
+        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiQ0tCIiwgInByaWNlIjogIjAuMDAxNjMiLCAiY2hhbmdlIjogIisxMy41NCUiLCAicnNpIjogIjc0LjMiLCAibWFjZCI6ICIwLjAwMDEiLCAidndhcCI6ICIwLjAwMjA2IiwgImRpZmYiOiAiLTIwLjg5IiwgInNpZ25hbF90eXBlIjogIlNFTEwiLCAiY29sb3IiOiAiI2U1OTg5YiJ9')" data-symbol="CKB">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CKB')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">CKB</div>
-            <div class="text-[8px] opacity-80 font-bold">+16.45%</div>
+            <div class="text-[8px] opacity-80 font-bold">+13.54%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #e5989b;" onclick="openModal('eyJzeW1ib2wiOiAiQlRUIiwgInByaWNlIjogIjAuMDAwMDAwMjg1IiwgImNoYW5nZSI6ICIrMS4xMyUiLCAicnNpIjogIjMxLjIiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDAzNjAiLCAiZGlmZiI6ICItMjAuNzUiLCAic2lnbmFsX3R5cGUiOiAiU0VMTCIsICJjb2xvciI6ICIjZTU5ODliIn0=')" data-symbol="BTT">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQlRUIiwgInByaWNlIjogIjAuMDAwMDAwMjkzIiwgImNoYW5nZSI6ICIrNC4wMCUiLCAicnNpIjogIjM3LjQiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMDAzNjAiLCAiZGlmZiI6ICItMTguNDgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="BTT">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BTT')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">BTT</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.13%</div>
+            <div class="text-[8px] opacity-80 font-bold">+4.00%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSE9UIiwgInByaWNlIjogIjAuMDAwMjk2IiwgImNoYW5nZSI6ICIrMy4zNSUiLCAicnNpIjogIjM5LjYiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDA1MjMiLCAiZGlmZiI6ICItNDMuMzYiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="HOT">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSE9UIiwgInByaWNlIjogIjAuMDAwMjg4IiwgImNoYW5nZSI6ICIrMC41OSUiLCAicnNpIjogIjM2LjUiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDA1MjIiLCAiZGlmZiI6ICItNDQuODUiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="HOT">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'HOT')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">HOT</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.35%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.59%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiR01UIiwgInByaWNlIjogIjAuMDA0MjciLCAiY2hhbmdlIjogIisxLjg0JSIsICJyc2kiOiAiMzEuMiIsICJtYWNkIjogIi0wLjAwMDQiLCAidndhcCI6ICIwLjAxODQiLCAiZGlmZiI6ICItNzYuODYiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="GMT">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiR01UIiwgInByaWNlIjogIjAuMDA0MjIiLCAiY2hhbmdlIjogIiswLjgxJSIsICJyc2kiOiAiMjkuOSIsICJtYWNkIjogIi0wLjAwMDQiLCAidndhcCI6ICIwLjAxODQiLCAiZGlmZiI6ICItNzcuMDgiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="GMT">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GMT')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">GMT</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.84%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.81%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiR01YIiwgInByaWNlIjogIjcuMDYiLCAiY2hhbmdlIjogIisyLjU0JSIsICJyc2kiOiAiNDMuNiIsICJtYWNkIjogIi0wLjE2NzIiLCAidndhcCI6ICIxMC4yOCIsICJkaWZmIjogIi0zMS4zMSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="GMX">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiR01YIiwgInByaWNlIjogIjYuOTkiLCAiY2hhbmdlIjogIisxLjUwJSIsICJyc2kiOiAiNDIuNiIsICJtYWNkIjogIi0wLjE3MjkiLCAidndhcCI6ICIxMC4yOCIsICJkaWZmIjogIi0zMi4wMCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="GMX">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'GMX')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">GMX</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.54%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.50%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU05YIiwgInByaWNlIjogIjAuMTE1IiwgImNoYW5nZSI6ICIrMC4yNiUiLCAicnNpIjogIjIzLjAiLCAibWFjZCI6ICItMC4wMTM0IiwgInZ3YXAiOiAiMC45MjgiLCAiZGlmZiI6ICItODcuNTIiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="SNX">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU05YIiwgInByaWNlIjogIjAuMTE1IiwgImNoYW5nZSI6ICIrMC4wOSUiLCAicnNpIjogIjIyLjgiLCAibWFjZCI6ICItMC4wMTM0IiwgInZ3YXAiOiAiMC45MjgiLCAiZGlmZiI6ICItODcuNTQiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="SNX">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SNX')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">SNX</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.26%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.09%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ1JWIiwgInByaWNlIjogIjAuMTI4IiwgImNoYW5nZSI6ICItMC4yMyUiLCAicnNpIjogIjEzLjgiLCAibWFjZCI6ICItMC4wMjg3IiwgInZ3YXAiOiAiMC4zNjQiLCAiZGlmZiI6ICItNjQuODciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="CRV">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ1JWIiwgInByaWNlIjogIjAuMTMwIiwgImNoYW5nZSI6ICIrMS40OCUiLCAicnNpIjogIjE2LjEiLCAibWFjZCI6ICItMC4wMjg1IiwgInZ3YXAiOiAiMC4zNjQiLCAiZGlmZiI6ICItNjQuMjIiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="CRV">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CRV')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">CRV</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.23%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.48%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRU5TIiwgInByaWNlIjogIjIuODkiLCAiY2hhbmdlIjogIisxLjQ3JSIsICJyc2kiOiAiMjQuNCIsICJtYWNkIjogIi0wLjM5NTQiLCAidndhcCI6ICIxMS42MCIsICJkaWZmIjogIi03NS4wNiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ENS">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRU5TIiwgInByaWNlIjogIjIuODYiLCAiY2hhbmdlIjogIiswLjE4JSIsICJyc2kiOiAiMjIuMyIsICJtYWNkIjogIi0wLjM5ODQiLCAidndhcCI6ICIxMS42MCIsICJkaWZmIjogIi03NS4zNyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ENS">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ENS')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ENS</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.47%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.18%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTFJDIiwgInByaWNlIjogIjAuMDA1NzgiLCAiY2hhbmdlIjogIi0xLjQ1JSIsICJyc2kiOiAiNDYuNSIsICJtYWNkIjogIi0wLjAwMDQiLCAidndhcCI6ICIwLjAzMzQiLCAiZGlmZiI6ICItODIuNzIiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="LRC">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTFJDIiwgInByaWNlIjogIjAuMDA1NjUiLCAiY2hhbmdlIjogIi0zLjY5JSIsICJyc2kiOiAiNDUuMSIsICJtYWNkIjogIi0wLjAwMDQiLCAidndhcCI6ICIwLjAzMzQiLCAiZGlmZiI6ICItODMuMDkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="LRC">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'LRC')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">LRC</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.45%</div>
+            <div class="text-[8px] opacity-80 font-bold">-3.69%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUFTSyIsICJwcmljZSI6ICIwLjIzOCIsICJjaGFuZ2UiOiAiKzAuNzIlIiwgInJzaSI6ICIzNC45IiwgIm1hY2QiOiAiLTAuMDI3NSIsICJ2d2FwIjogIjAuNjEwIiwgImRpZmYiOiAiLTYxLjA1IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="MASK">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUFTSyIsICJwcmljZSI6ICIwLjIzNyIsICJjaGFuZ2UiOiAiKzAuMzAlIiwgInJzaSI6ICIzNC4zIiwgIm1hY2QiOiAiLTAuMDI3NiIsICJ2d2FwIjogIjAuNjEwIiwgImRpZmYiOiAiLTYxLjE5IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="MASK">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MASK')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">MASK</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.72%</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.30%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiV09PIiwgInByaWNlIjogIjAuMDA4MjIiLCAiY2hhbmdlIjogIi0yLjE0JSIsICJyc2kiOiAiNDYuMyIsICJtYWNkIjogIi0wLjAwMDYiLCAidndhcCI6ICIwLjAyODgiLCAiZGlmZiI6ICItNzEuNTQiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="WOO">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiV09PIiwgInByaWNlIjogIjAuMDA4NjciLCAiY2hhbmdlIjogIiszLjIxJSIsICJyc2kiOiAiNTAuOSIsICJtYWNkIjogIi0wLjAwMDYiLCAidndhcCI6ICIwLjAyODgiLCAiZGlmZiI6ICItNjkuOTYiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="WOO">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'WOO')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">WOO</div>
-            <div class="text-[8px] opacity-80 font-bold">-2.14%</div>
+            <div class="text-[8px] opacity-80 font-bold">+3.21%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ1ZYIiwgInByaWNlIjogIjAuODMwIiwgImNoYW5nZSI6ICIrMC4zNiUiLCAicnNpIjogIjIyLjIiLCAibWFjZCI6ICItMC4yMDExIiwgInZ3YXAiOiAiMi4xMCIsICJkaWZmIjogIi02MC40NSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="CVX">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ1ZYIiwgInByaWNlIjogIjAuODQ5IiwgImNoYW5nZSI6ICIrMi42NiUiLCAicnNpIjogIjI0LjciLCAibWFjZCI6ICItMC4xOTk2IiwgInZ3YXAiOiAiMi4xMCIsICJkaWZmIjogIi01OS41MyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="CVX">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CVX')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">CVX</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.36%</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.66%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU1VTSEkiLCAicHJpY2UiOiAiMC4xMjQiLCAiY2hhbmdlIjogIisxLjk2JSIsICJyc2kiOiAiMjkuMCIsICJtYWNkIjogIi0wLjAxMjgiLCAidndhcCI6ICIwLjM2OSIsICJkaWZmIjogIi02Ni4yMSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="SUSHI">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU1VTSEkiLCAicHJpY2UiOiAiMC4xMjUiLCAiY2hhbmdlIjogIisyLjIxJSIsICJyc2kiOiAiMjkuMyIsICJtYWNkIjogIi0wLjAxMjciLCAidndhcCI6ICIwLjM2OCIsICJkaWZmIjogIi02Ni4xMiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="SUSHI">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SUSHI')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">SUSHI</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.96%</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.21%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiWUZJIiwgInByaWNlIjogIjE0MzAuODAiLCAiY2hhbmdlIjogIisyLjE1JSIsICJyc2kiOiAiMzAuMyIsICJtYWNkIjogIi0xMjMuMzQ1MSIsICJ2d2FwIjogIjM2MjIuMDgiLCAiZGlmZiI6ICItNjAuNTAiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="YFI">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiWUZJIiwgInByaWNlIjogIjE0MjMuMDAiLCAiY2hhbmdlIjogIisxLjU5JSIsICJyc2kiOiAiMjkuNSIsICJtYWNkIjogIi0xMjMuOTY3MyIsICJ2d2FwIjogIjM2MjAuNTMiLCAiZGlmZiI6ICItNjAuNzAiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="YFI">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'YFI')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">YFI</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.15%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.59%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiMUlOQ0giLCAicHJpY2UiOiAiMC4wNDgyIiwgImNoYW5nZSI6ICIrMi4yOSUiLCAicnNpIjogIjI0LjciLCAibWFjZCI6ICItMC4wMDY4IiwgInZ3YXAiOiAiMC4xNTAiLCAiZGlmZiI6ICItNjcuODQiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="1INCH">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiMUlOQ0giLCAicHJpY2UiOiAiMC4wNDgwIiwgImNoYW5nZSI6ICIrMS43NiUiLCAicnNpIjogIjIzLjkiLCAibWFjZCI6ICItMC4wMDY4IiwgInZ3YXAiOiAiMC4xNDkiLCAiZGlmZiI6ICItNjcuOTkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="1INCH">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, '1INCH')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">1INCH</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.29%</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.76%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiWlJYIiwgInByaWNlIjogIjAuMDY1NyIsICJjaGFuZ2UiOiAiKzAuOTQlIiwgInJzaSI6ICIzNS4xIiwgIm1hY2QiOiAiLTAuMDA1OSIsICJ2d2FwIjogIjAuMTQ5IiwgImRpZmYiOiAiLTU2LjE2IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="ZRX">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiWlJYIiwgInByaWNlIjogIjAuMDY1MyIsICJjaGFuZ2UiOiAiKzAuMjklIiwgInJzaSI6ICIzNC40IiwgIm1hY2QiOiAiLTAuMDA1OSIsICJ2d2FwIjogIjAuMTQ5IiwgImRpZmYiOiAiLTU2LjQzIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="ZRX">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ZRX')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">ZRX</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.29%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiVU1BIiwgInByaWNlIjogIjAuMTk2IiwgImNoYW5nZSI6ICIrMS42MSUiLCAicnNpIjogIjI5LjkiLCAibWFjZCI6ICItMC4wMjY3IiwgInZ3YXAiOiAiMC42NjEiLCAiZGlmZiI6ICItNzAuMzgiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="UMA">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'UMA')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">UMA</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.61%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTk1SIiwgInByaWNlIjogIjYuMjkiLCAiY2hhbmdlIjogIisyLjQ2JSIsICJyc2kiOiAiMzQuNyIsICJtYWNkIjogIi0wLjY2NTAiLCAidndhcCI6ICIxMS4zNCIsICJkaWZmIjogIi00NC41OCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="NMR">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'NMR')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">NMR</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.46%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSkFTTVkiLCAicHJpY2UiOiAiMC4wMDI3OSIsICJjaGFuZ2UiOiAiLTUuMTklIiwgInJzaSI6ICI0MC41IiwgIm1hY2QiOiAiLTAuMDAwMiIsICJ2d2FwIjogIjAuMDA3NzIiLCAiZGlmZiI6ICItNjMuODUiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="JASMY">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'JASMY')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">JASMY</div>
+            <div class="text-[8px] opacity-80 font-bold">-5.19%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQ0VMTyIsICJwcmljZSI6ICIwLjA0ODciLCAiY2hhbmdlIjogIiswLjg1JSIsICJyc2kiOiAiMzkuMyIsICJtYWNkIjogIi0wLjAwNDYiLCAidndhcCI6ICIwLjE1OSIsICJkaWZmIjogIi02OS40NiIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="CELO">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CELO')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">CELO</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.85%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiVFdUIiwgInByaWNlIjogIjAuMjMxIiwgImNoYW5nZSI6ICItMC4zOSUiLCAicnNpIjogIjIxLjYiLCAibWFjZCI6ICItMC4wMzg2IiwgInZ3YXAiOiAiMC45MzMiLCAiZGlmZiI6ICItNzUuMjMiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="TWT">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TWT')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">TWT</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.39%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSUQiLCAicHJpY2UiOiAiMC4wMTc4IiwgImNoYW5nZSI6ICIrNS40OSUiLCAicnNpIjogIjM5LjAiLCAibWFjZCI6ICItMC4wMDIxIiwgInZ3YXAiOiAiMC4wNjE3IiwgImRpZmYiOiAiLTcxLjA1IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="ID">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ID')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ID</div>
+            <div class="text-[8px] opacity-80 font-bold">+5.49%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRURVIiwgInByaWNlIjogIjAuMDI5MSIsICJjaGFuZ2UiOiAiKzkuNDglIiwgInJzaSI6ICIxOC44IiwgIm1hY2QiOiAiLTAuMDA1NSIsICJ2d2FwIjogIjAuMTE4IiwgImRpZmYiOiAiLTc1LjQxIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="EDU">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'EDU')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">EDU</div>
+            <div class="text-[8px] opacity-80 font-bold">+9.48%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVJLTSIsICJwcmljZSI6ICIwLjA1ODIiLCAiY2hhbmdlIjogIi0wLjY2JSIsICJyc2kiOiAiMjQuMCIsICJtYWNkIjogIi0wLjAwOTciLCAidndhcCI6ICIwLjE5NCIsICJkaWZmIjogIi03MC4wMiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ARKM">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ARKM')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ARKM</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.66%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUFWIiwgInByaWNlIjogIjAuMDA1NTQiLCAiY2hhbmdlIjogIi0wLjY2JSIsICJyc2kiOiAiMzQuNCIsICJtYWNkIjogIi0wLjAwMDYiLCAidndhcCI6ICIwLjAyODciLCAiZGlmZiI6ICItODAuNzIiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="MAV">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MAV')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">MAV</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.66%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ1lCRVIiLCAicHJpY2UiOiAiMC4xNjkiLCAiY2hhbmdlIjogIisxLjc0JSIsICJyc2kiOiAiMjguMyIsICJtYWNkIjogIi0wLjAyMTgiLCAidndhcCI6ICIwLjc2MiIsICJkaWZmIjogIi03Ny44MSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="CYBER">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CYBER')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">CYBER</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.74%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU0FUUyIsICJwcmljZSI6ICIwLjAwMDAwMDAwNjA4IiwgImNoYW5nZSI6ICIrMi4xNyUiLCAicnNpIjogIjcuOSIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMDAwMDAyMjQiLCAiZGlmZiI6ICItNzIuODgiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="SATS">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SATS')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">SATS</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.17%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUkFUUyIsICJwcmljZSI6ICIwLjAwMDAwODY3IiwgImNoYW5nZSI6ICIrMC43MCUiLCAicnNpIjogIjM1LjMiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMzA1IiwgImRpZmYiOiAiLTcxLjU4IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="RATS">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RATS')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">RATS</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.70%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTVlSTyIsICJwcmljZSI6ICIwLjAwMDg3MSIsICJjaGFuZ2UiOiAiLTcuMTQlIiwgInJzaSI6ICI0Ni45IiwgIm1hY2QiOiAiLTAuMDAwMSIsICJ2d2FwIjogIjAuMDAzNTciLCAiZGlmZiI6ICItNzUuNjciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="MYRO">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MYRO')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">MYRO</div>
+            <div class="text-[8px] opacity-80 font-bold">-7.14%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVFVSQk8iLCAicHJpY2UiOiAiMC4wMDA0OTgiLCAiY2hhbmdlIjogIiswLjQwJSIsICJyc2kiOiAiMzguOCIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMTc5IiwgImRpZmYiOiAiLTcyLjI5IiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="TURBO">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TURBO')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">TURBO</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.40%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUVNRSIsICJwcmljZSI6ICIwLjAwMDM4OSIsICJjaGFuZ2UiOiAiLTYuNDYlIiwgInJzaSI6ICI1Ni40IiwgIm1hY2QiOiAiMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDEyMiIsICJkaWZmIjogIi02OC4zNCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MEME">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MEME')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">MEME</div>
+            <div class="text-[8px] opacity-80 font-bold">-6.46%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUE9QQ0FUIiwgInByaWNlIjogIjAuMDI0MCIsICJjaGFuZ2UiOiAiLTAuMTclIiwgInJzaSI6ICI0NC40IiwgIm1hY2QiOiAiLTAuMDAyNSIsICJ2d2FwIjogIjAuMTA0IiwgImRpZmYiOiAiLTc2LjkwIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="POPCAT">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'POPCAT')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">POPCAT</div>
+            <div class="text-[8px] opacity-80 font-bold">-0.17%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTU9HIiwgInByaWNlIjogIjAuMDAwMDAwMDY4MSIsICJjaGFuZ2UiOiAiKzAuMTIlIiwgInJzaSI6ICIyMy4xIiwgIm1hY2QiOiAiLTAuMDAwMCIsICJ2d2FwIjogIjAuMDAwMDAwMjc5IiwgImRpZmYiOiAiLTc1LjY2IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="MOG">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MOG')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">MOG</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.12%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUVXIiwgInByaWNlIjogIjAuMDAwMjU4IiwgImNoYW5nZSI6ICItMS45NyUiLCAicnNpIjogIjM5LjciLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDEwMSIsICJkaWZmIjogIi03NC40NyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="MEW">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MEW')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">MEW</div>
+            <div class="text-[8px] opacity-80 font-bold">-1.97%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQk9NRSIsICJwcmljZSI6ICIwLjAwMDQyNCIsICJjaGFuZ2UiOiAiKzIuNzYlIiwgInJzaSI6ICI0My4xIiwgIm1hY2QiOiAiLTAuMDAwMCIsICJ2d2FwIjogIjAuMDAwODcxIiwgImRpZmYiOiAiLTUxLjMzIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="BOME">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BOME')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">BOME</div>
+            <div class="text-[8px] opacity-80 font-bold">+2.76%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiREVHRU4iLCAicHJpY2UiOiAiMC4wMDA1MTciLCAiY2hhbmdlIjogIi02LjA0JSIsICJyc2kiOiAiMjYuNSIsICJtYWNkIjogIi0wLjAwMDEiLCAidndhcCI6ICIwLjAwMTA2IiwgImRpZmYiOiAiLTUxLjQxIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="DEGEN">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DEGEN')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">DEGEN</div>
+            <div class="text-[8px] opacity-80 font-bold">-6.04%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQUVWTyIsICJwcmljZSI6ICIwLjAxNDIiLCAiY2hhbmdlIjogIiswLjk5JSIsICJyc2kiOiAiNDIuMiIsICJtYWNkIjogIi0wLjAwMTIiLCAidndhcCI6ICIwLjA2MjQiLCAiZGlmZiI6ICItNzcuMTMiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="AEVO">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'AEVO')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">AEVO</div>
+            <div class="text-[8px] opacity-80 font-bold">+0.99%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUVUSVMiLCAicHJpY2UiOiAiMS43OCIsICJjaGFuZ2UiOiAiLTMuMTElIiwgInJzaSI6ICIzMC44IiwgIm1hY2QiOiAiLTAuMjE0MiIsICJ2d2FwIjogIjYuMDgiLCAiZGlmZiI6ICItNzAuNzYiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="METIS">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'METIS')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">METIS</div>
+            <div class="text-[8px] opacity-80 font-bold">-3.11%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiT05UIiwgInByaWNlIjogIjAuMDI5MSIsICJjaGFuZ2UiOiAiKzEuMjElIiwgInJzaSI6ICIzNC4yIiwgIm1hY2QiOiAiLTAuMDAzMSIsICJ2d2FwIjogIjAuMDcyNCIsICJkaWZmIjogIi01OS43NSIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ONT">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ONT')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">ONT</div>
+            <div class="text-[8px] opacity-80 font-bold">+1.21%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0tMIiwgInByaWNlIjogIjAuMDAyMzUiLCAiY2hhbmdlIjogIiswLjk0JSIsICJyc2kiOiAiMzIuNCIsICJtYWNkIjogIi0wLjAwMDMiLCAidndhcCI6ICIwLjAxMDEiLCAiZGlmZiI6ICItNzYuNzQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="SKL">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SKL')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">SKL</div>
             <div class="text-[8px] opacity-80 font-bold">+0.94%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiVU1BIiwgInByaWNlIjogIjAuMTk3IiwgImNoYW5nZSI6ICIrMi41NCUiLCAicnNpIjogIjMxLjEiLCAibWFjZCI6ICItMC4wMjY2IiwgInZ3YXAiOiAiMC42NjIiLCAiZGlmZiI6ICItNzAuMTQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="UMA">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'UMA')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">UMA</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.54%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTk1SIiwgInByaWNlIjogIjYuMzIiLCAiY2hhbmdlIjogIiszLjA1JSIsICJyc2kiOiAiMzUuMyIsICJtYWNkIjogIi0wLjY2MjEiLCAidndhcCI6ICIxMS4zNSIsICJkaWZmIjogIi00NC4yNyIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="NMR">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'NMR')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">NMR</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.05%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiSkFTTVkiLCAicHJpY2UiOiAiMC4wMDI4NCIsICJjaGFuZ2UiOiAiLTMuNTMlIiwgInJzaSI6ICI0MS44IiwgIm1hY2QiOiAiLTAuMDAwMiIsICJ2d2FwIjogIjAuMDA3NzMiLCAiZGlmZiI6ICItNjMuMjQiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="JASMY">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'JASMY')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">JASMY</div>
-            <div class="text-[8px] opacity-80 font-bold">-3.53%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQ0VMTyIsICJwcmljZSI6ICIwLjA0OTMiLCAiY2hhbmdlIjogIisxLjk5JSIsICJyc2kiOiAiNDAuNCIsICJtYWNkIjogIi0wLjAwNDYiLCAidndhcCI6ICIwLjE1OSIsICJkaWZmIjogIi02OS4xNCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="CELO">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CELO')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">CELO</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.99%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiVFdUIiwgInByaWNlIjogIjAuMjQxIiwgImNoYW5nZSI6ICIrMy44OCUiLCAicnNpIjogIjI2LjMiLCAibWFjZCI6ICItMC4wMzc4IiwgInZ3YXAiOiAiMC45MzMiLCAiZGlmZiI6ICItNzQuMTkiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="TWT">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TWT')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">TWT</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.88%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiSUQiLCAicHJpY2UiOiAiMC4wMTc1IiwgImNoYW5nZSI6ICIrMy40OCUiLCAicnNpIjogIjM3LjIiLCAibWFjZCI6ICItMC4wMDIxIiwgInZ3YXAiOiAiMC4wNjE3IiwgImRpZmYiOiAiLTcxLjYyIiwgInNpZ25hbF90eXBlIjogIkJVWSIsICJjb2xvciI6ICIjNTJiNzg4In0=')" data-symbol="ID">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ID')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ID</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.48%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiRURVIiwgInByaWNlIjogIjAuMDI4MCIsICJjaGFuZ2UiOiAiKzUuNTclIiwgInJzaSI6ICIxNi4wIiwgIm1hY2QiOiAiLTAuMDA1NiIsICJ2d2FwIjogIjAuMTE4IiwgImRpZmYiOiAiLTc2LjMwIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="EDU">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'EDU')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">EDU</div>
-            <div class="text-[8px] opacity-80 font-bold">+5.57%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQVJLTSIsICJwcmljZSI6ICIwLjA1ODciLCAiY2hhbmdlIjogIiswLjAzJSIsICJyc2kiOiAiMjQuNCIsICJtYWNkIjogIi0wLjAwOTYiLCAidndhcCI6ICIwLjE5NCIsICJkaWZmIjogIi02OS44MyIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="ARKM">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ARKM')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ARKM</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.03%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUFWIiwgInByaWNlIjogIjAuMDA1NTEiLCAiY2hhbmdlIjogIi0xLjE4JSIsICJyc2kiOiAiMzQuMiIsICJtYWNkIjogIi0wLjAwMDYiLCAidndhcCI6ICIwLjAyODciLCAiZGlmZiI6ICItODAuODQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="MAV">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MAV')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">MAV</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.18%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQ1lCRVIiLCAicHJpY2UiOiAiMC4xNjUiLCAiY2hhbmdlIjogIi0wLjU0JSIsICJyc2kiOiAiMjUuOSIsICJtYWNkIjogIi0wLjAyMjEiLCAidndhcCI6ICIwLjc2MyIsICJkaWZmIjogIi03OC4zMiIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="CYBER">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'CYBER')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">CYBER</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.54%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU0FUUyIsICJwcmljZSI6ICIwLjAwMDAwMDAwNjE4IiwgImNoYW5nZSI6ICIrMy45NiUiLCAicnNpIjogIjguNCIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMDAwMDAyMjQiLCAiZGlmZiI6ICItNzIuNDEiLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="SATS">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SATS')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">SATS</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.96%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUkFUUyIsICJwcmljZSI6ICIwLjAwMDAwODc0IiwgImNoYW5nZSI6ICIrMS41MSUiLCAicnNpIjogIjM1LjgiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDAwMzA1IiwgImRpZmYiOiAiLTcxLjQyIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="RATS">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RATS')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">RATS</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.51%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTVlSTyIsICJwcmljZSI6ICIwLjAwMDk0NSIsICJjaGFuZ2UiOiAiKzAuNzUlIiwgInJzaSI6ICI0OC45IiwgIm1hY2QiOiAiLTAuMDAwMSIsICJ2d2FwIjogIjAuMDAzNTgiLCAiZGlmZiI6ICItNzMuNjciLCAic2lnbmFsX3R5cGUiOiAiU1RST05HIEJVWSIsICJjb2xvciI6ICIjMWI0MzMyIn0=')" data-symbol="MYRO">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MYRO')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">MYRO</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.75%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiVFVSQk8iLCAicHJpY2UiOiAiMC4wMDA1MDgiLCAiY2hhbmdlIjogIisyLjM4JSIsICJyc2kiOiAiNDAuOCIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMTc5IiwgImRpZmYiOiAiLTcxLjc2IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="TURBO">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'TURBO')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">TURBO</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.38%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUVNRSIsICJwcmljZSI6ICIwLjAwMDQwNiIsICJjaGFuZ2UiOiAiLTIuNDAlIiwgInJzaSI6ICI1Ny44IiwgIm1hY2QiOiAiMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDEyMyIsICJkaWZmIjogIi02Ni45OSIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MEME">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MEME')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">MEME</div>
-            <div class="text-[8px] opacity-80 font-bold">-2.40%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiUE9QQ0FUIiwgInByaWNlIjogIjAuMDI0MCIsICJjaGFuZ2UiOiAiLTAuMTIlIiwgInJzaSI6ICI0NC41IiwgIm1hY2QiOiAiLTAuMDAyNSIsICJ2d2FwIjogIjAuMTA0IiwgImRpZmYiOiAiLTc2Ljg5IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="POPCAT">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'POPCAT')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">POPCAT</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.12%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTU9HIiwgInByaWNlIjogIjAuMDAwMDAwMDY5MSIsICJjaGFuZ2UiOiAiKzEuNjklIiwgInJzaSI6ICIyNC43IiwgIm1hY2QiOiAiLTAuMDAwMCIsICJ2d2FwIjogIjAuMDAwMDAwMjgwIiwgImRpZmYiOiAiLTc1LjMwIiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="MOG">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MOG')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">MOG</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.69%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiTUVXIiwgInByaWNlIjogIjAuMDAwMjY0IiwgImNoYW5nZSI6ICIrMC41MyUiLCAicnNpIjogIjQxLjUiLCAibWFjZCI6ICItMC4wMDAwIiwgInZ3YXAiOiAiMC4wMDEwMSIsICJkaWZmIjogIi03My44NCIsICJzaWduYWxfdHlwZSI6ICJTVFJPTkcgQlVZIiwgImNvbG9yIjogIiMxYjQzMzIifQ==')" data-symbol="MEW">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MEW')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">MEW</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.53%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiQk9NRSIsICJwcmljZSI6ICIwLjAwMDQyMyIsICJjaGFuZ2UiOiAiKzIuNjklIiwgInJzaSI6ICI0My4xIiwgIm1hY2QiOiAiLTAuMDAwMCIsICJ2d2FwIjogIjAuMDAwODcxIiwgImRpZmYiOiAiLTUxLjM3IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="BOME">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'BOME')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">BOME</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.69%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiREVHRU4iLCAicHJpY2UiOiAiMC4wMDA1NDIiLCAiY2hhbmdlIjogIi0xLjYwJSIsICJyc2kiOiAiMjguMSIsICJtYWNkIjogIi0wLjAwMDEiLCAidndhcCI6ICIwLjAwMTA2IiwgImRpZmYiOiAiLTQ5LjE4IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="DEGEN">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'DEGEN')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">DEGEN</div>
-            <div class="text-[8px] opacity-80 font-bold">-1.60%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiQUVWTyIsICJwcmljZSI6ICIwLjAxNDciLCAiY2hhbmdlIjogIiszLjg5JSIsICJyc2kiOiAiNDQuNyIsICJtYWNkIjogIi0wLjAwMTIiLCAidndhcCI6ICIwLjA2MjUiLCAiZGlmZiI6ICItNzYuNDgiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="AEVO">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'AEVO')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">AEVO</div>
-            <div class="text-[8px] opacity-80 font-bold">+3.89%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUVUSVMiLCAicHJpY2UiOiAiMS44MyIsICJjaGFuZ2UiOiAiKzAuMDAlIiwgInJzaSI6ICIzMi42IiwgIm1hY2QiOiAiLTAuMjA5NiIsICJ2d2FwIjogIjYuMDgiLCAiZGlmZiI6ICItNjkuODQiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="METIS">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'METIS')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">METIS</div>
-            <div class="text-[8px] opacity-80 font-bold">+0.00%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiT05UIiwgInByaWNlIjogIjAuMDI5MiIsICJjaGFuZ2UiOiAiKzEuNjclIiwgInJzaSI6ICIzNC44IiwgIm1hY2QiOiAiLTAuMDAzMSIsICJ2d2FwIjogIjAuMDcyNCIsICJkaWZmIjogIi01OS41OCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="ONT">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'ONT')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">ONT</div>
-            <div class="text-[8px] opacity-80 font-bold">+1.67%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiU0tMIiwgInByaWNlIjogIjAuMDAyNDMiLCAiY2hhbmdlIjogIis0LjQ1JSIsICJyc2kiOiAiMzYuMCIsICJtYWNkIjogIi0wLjAwMDMiLCAidndhcCI6ICIwLjAxMDEiLCAiZGlmZiI6ICItNzUuOTYiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="SKL">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SKL')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">SKL</div>
-            <div class="text-[8px] opacity-80 font-bold">+4.45%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU0MiLCAicHJpY2UiOiAiMC4wMDA1MjMiLCAiY2hhbmdlIjogIisyLjY1JSIsICJyc2kiOiAiMjkuMiIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMTEzIiwgImRpZmYiOiAiLTUzLjY3IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="SC">
+        <div class="coin-box p-3 text-center relative" style="background-color: #1b4332;" onclick="openModal('eyJzeW1ib2wiOiAiU0MiLCAicHJpY2UiOiAiMC4wMDA1MTMiLCAiY2hhbmdlIjogIiswLjU1JSIsICJyc2kiOiAiMjQuNyIsICJtYWNkIjogIi0wLjAwMDAiLCAidndhcCI6ICIwLjAwMTEyIiwgImRpZmYiOiAiLTU0LjU4IiwgInNpZ25hbF90eXBlIjogIlNUUk9ORyBCVVkiLCAiY29sb3IiOiAiIzFiNDMzMiJ9')" data-symbol="SC">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'SC')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">SC</div>
-            <div class="text-[8px] opacity-80 font-bold">+2.65%</div>
-        </div>
-        
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUkFZIiwgInByaWNlIjogIjEuMjQiLCAiY2hhbmdlIjogIiswLjU1JSIsICJyc2kiOiAiNDQuOCIsICJtYWNkIjogIi0wLjA5MzIiLCAidndhcCI6ICIxLjIyIiwgImRpZmYiOiAiMS42OCIsICJzaWduYWxfdHlwZSI6ICJCVVkiLCAiY29sb3IiOiAiIzUyYjc4OCJ9')" data-symbol="RAY">
-            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RAY')">★</span></div>
-            <div class="font-bold text-[11px] font-mono mt-1">RAY</div>
             <div class="text-[8px] opacity-80 font-bold">+0.55%</div>
         </div>
         
-        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUFHSUMiLCAicHJpY2UiOiAiMC4wNzIwIiwgImNoYW5nZSI6ICItMC4zMiUiLCAicnNpIjogIjU3LjYiLCAibWFjZCI6ICItMC4wMDIwIiwgInZ3YXAiOiAiMC4xMDIiLCAiZGlmZiI6ICItMjkuOTkiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="MAGIC">
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiUkFZIiwgInByaWNlIjogIjEuMTkiLCAiY2hhbmdlIjogIi0zLjUwJSIsICJyc2kiOiAiNDEuOCIsICJtYWNkIjogIi0wLjA5NzIiLCAidndhcCI6ICIxLjIyIiwgImRpZmYiOiAiLTIuNDIiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="RAY">
+            <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'RAY')">★</span></div>
+            <div class="font-bold text-[11px] font-mono mt-1">RAY</div>
+            <div class="text-[8px] opacity-80 font-bold">-3.50%</div>
+        </div>
+        
+        <div class="coin-box p-3 text-center relative" style="background-color: #52b788;" onclick="openModal('eyJzeW1ib2wiOiAiTUFHSUMiLCAicHJpY2UiOiAiMC4wNzU0IiwgImNoYW5nZSI6ICIrNC4zNCUiLCAicnNpIjogIjYwLjgiLCAibWFjZCI6ICItMC4wMDE3IiwgInZ3YXAiOiAiMC4xMDIiLCAiZGlmZiI6ICItMjYuNzEiLCAic2lnbmFsX3R5cGUiOiAiQlVZIiwgImNvbG9yIjogIiM1MmI3ODgifQ==')" data-symbol="MAGIC">
             <div class="flex justify-start"><span class="star-btn" onclick="toggleFav(event, 'MAGIC')">★</span></div>
             <div class="font-bold text-[11px] font-mono mt-1">MAGIC</div>
-            <div class="text-[8px] opacity-80 font-bold">-0.32%</div>
+            <div class="text-[8px] opacity-80 font-bold">+4.34%</div>
         </div>
         
             </div>
